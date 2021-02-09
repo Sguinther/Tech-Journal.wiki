@@ -1,0 +1,6 @@
+- How to disable the use of root through SSH
+- vi /etc/ssh/sshd_config
+- In this file you are going to add PermitRootLogin no
+- Now save and exit file
+- /etc/init.d/sshd restart
+- Or systemctl restart sshd.service
