@@ -1,4 +1,4 @@
-Sam Guinther SYS265 Tech journal:
+Sam Guinther Tech journal:
 
 
 Labs:
