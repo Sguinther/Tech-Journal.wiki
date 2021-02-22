@@ -8,7 +8,7 @@ Next, grab your ssh information and connect to the Rhel box with:
 
 - ssh ec2-user@yourip -i keyfilepath
 
-This key file path is important: when you generate the key for the VMs, make sure you save this and keep it somewhere that you will be able to find and DO NOT DELETE IT. This is your only way to get into any VMs that you make here. 
+This key file path is important: when you generate the key for the VMs, make sure you save this and keep it somewhere that you will be able to find and DO NOT DELETE IT. This is your only way to get into any VMs that you make here. In my case I just put it on my desktop like in the demo video.
 
 Next, update and install python.
 
@@ -40,8 +40,10 @@ Next you must add port 3389 to the inbound rules in the security group.
 
 Next, go to the page to decrypt your key into a useable password on the downloaded RDP app to access your server and then you're in!
 
+to do this go to the key decryption menu and drag your key file into the area provided then press decrypt. Easy as that. 
+
 
 Reflective:
 
-My lab went smoothly except for accessing my webserver. I am still stumped as to why this is happening, as the correct firewall rules have been implemented and 
+My lab went smoothly except for accessing my webserver. I am still stumped as to why this is happening, as the correct firewall rules have been implemented and the server runs and returns data based on me trying to connect but I would never actually complete the connection.
 
