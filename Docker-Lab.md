@@ -79,6 +79,16 @@ Network the docker containers:
 - docker stop {container name}
 - docker ps
 
+***COMPOSE x WORDPRESS***
+- mkdir wordpress
+- cd into wordpress 
+- create file docker-compose.yml
+
+Try deep breathing techniques for this part and maybe use some CBD because you are not going to have fun with this next step. 
+
+vi into your compose doc and write this out:
+
+https://github.com/Sguinther/Tech-Journal/blob/master/compose.png
 
 
 
